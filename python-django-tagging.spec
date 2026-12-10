@@ -13,6 +13,7 @@ URL:            https://github.com/Fantomas42/django-tagging
 Source0:        http://django-tagging.googlecode.com/files/%{realname}-%{version}.tar.gz
 BuildArch:      noarch
 BuildRequires:  python-devel
+BuildRequires:  python%{pyver}dist(setuptools)
 Requires:       python-django
 
 %description
